@@ -1,5 +1,11 @@
-const btn = document.getElementById("createBtn");
+const btn =document.getElementById("btn");
+const output = document.getElementById("output");
+
+let count = 0;
 
 btn.addEventListener("click", () => {
-  alert("Button works!");
+    count++;
+    output.textContent = count;
+
 });
+
